@@ -1,36 +1,33 @@
-# DEADBEAT DISCO — Proyecto GDevelop
+# DEADBEAT DISCO — GDevelop
 
-Este directorio contiene la reconstrucción nativa de DEADBEAT DISCO para GDevelop. La fuente de referencia es la rama `main` del repositorio; el trabajo se realiza en `migration/gdevelop`.
+Proyecto nativo GDevelop 5.6 para PC y navegador. Fuente de referencia: `main`; implementación en `migration/gdevelop`.
+
+## Decisiones aprobadas
+- Combate de acción directa, sin dados como mecánica principal.
+- Protagonista en solitario, sin compañeros de IA.
+- Mazmorras híbridas: salas autorales con conexiones, rotaciones y encuentros procedurales reproducibles por semilla.
 
 ## Abrir
+1. Clona el repositorio y cambia a `migration/gdevelop`.
+2. Abre GDevelop y selecciona **Abrir proyecto**.
+3. Abre `gdevelop/game.json`.
+4. Ejecuta la previsualización con F5.
 
-1. Instala/abre GDevelop.
-2. Selecciona **Abrir proyecto**.
-3. Abre `game.json` de este directorio.
-4. La escena inicial es `Boot`.
+## Controles de la vertical slice
+- WASD / flechas: movimiento.
+- Ratón izquierdo o Espacio: ataque cuerpo a cuerpo.
+- E: descender desde el Refugio.
+- Ratón/Intro: avanzar por menús.
 
-El proyecto se ha creado como andamiaje editable. No representa todavía la migración jugable completa.
-
-## Escenas iniciales
-
-- `Boot`: punto de entrada y estado de carga.
-- `MainMenu`: menú y navegación.
-- `Intro`: secuencia de apertura.
-- `Refuge`: Refugio y estaciones.
-- `Dungeon`: mapa y salas.
-- `Combat`: combate y encuentros.
-- `Results`: victoria, derrota y recompensas.
-
-## Arquitectura
-
-- Escenas, objetos, capas y eventos de GDevelop para runtime y presentación.
-- Eventos externos para sistemas reutilizables.
-- Extensiones JavaScript para lógica de dominio que requiera código.
-- Scripts puros para generación determinista y utilidades testeables.
-- Assets importados por lotes desde el manifiesto original.
-
-No se carga el HTML original dentro del proyecto ni se mantiene un segundo canvas externo.
+## Tests del generador
+Requiere Node.js 20 o superior:
+```bash
+cd gdevelop
+npm test
+```
+No hay dependencias npm externas.
 
 ## Estado
+El proyecto incluye siete escenas, recursos reales y una primera implementación de movimiento, persecución enemiga y ataque cuerpo a cuerpo. El generador híbrido es un módulo determinista independiente con tests. Su integración directa en la escena Dungeon y la validación en el editor siguen pendientes.
 
-Fase 00: auditoría y scaffold creados. La apertura en el editor GDevelop y la validación runtime aún requieren prueba manual en GDevelop.
+No se incrusta el HTML original dentro de GDevelop. La build HTML se conserva como referencia para las pruebas de paridad. La migración completa todavía requiere armas, jefes, más enemigos, salas, inventario, progresión, guardado, audio, cinemáticas y QA.
