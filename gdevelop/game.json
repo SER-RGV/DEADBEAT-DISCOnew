@@ -226,6 +226,57 @@
       "instances": [
         {
           "angle": 0,
+          "customSize": true,
+          "height": 720,
+          "keepRatio": true,
+          "layer": "",
+          "locked": true,
+          "name": "BootBackdrop",
+          "persistentUuid": "ddg-menu-bootbackdrop-0001",
+          "width": 1280,
+          "x": 0,
+          "y": 0,
+          "zOrder": 0,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 167,
+          "keepRatio": true,
+          "layer": "",
+          "locked": true,
+          "name": "BootDJBooth",
+          "persistentUuid": "ddg-menu-bootdjbooth-0001",
+          "width": 260,
+          "x": 890,
+          "y": 420,
+          "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 267,
+          "keepRatio": true,
+          "layer": "",
+          "locked": true,
+          "name": "BootHero",
+          "persistentUuid": "ddg-menu-boothero-0001",
+          "width": 150,
+          "x": 500,
+          "y": 410,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
           "customSize": false,
           "height": 0,
           "keepRatio": true,
@@ -261,6 +312,219 @@
             "g": 235,
             "b": 225
           }
+        },
+        {
+          "name": "BootBackdrop",
+          "tags": "",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/floor_00_limbo_marble.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256,
+                        "y": 512
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 256,
+                        "y": 256
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "BootHero",
+          "tags": "",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "behaviors": [
+            {
+              "name": "TopDownMovement",
+              "type": "TopDownMovementBehavior::TopDownMovementBehavior",
+              "acceleration": 850,
+              "maxSpeed": 250,
+              "angularMaxSpeed": 300,
+              "deceleration": 1100,
+              "allowDiagonals": true,
+              "angleOffset": 0,
+              "customIsometryAngle": 30,
+              "ignoreDefaultControls": false,
+              "movementAngleOffset": 0,
+              "rotateObject": false,
+              "viewpoint": "TopDown"
+            }
+          ],
+          "animations": [
+            {
+              "name": "idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/player_idle_00.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 144,
+                        "y": 512
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 144,
+                        "y": 256
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "walk",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.11,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/player_walk_00.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 168,
+                        "y": 512
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 168,
+                        "y": 256
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/player_walk_01.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 168,
+                        "y": 512
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 168,
+                        "y": 256
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/player_walk_02.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 168,
+                        "y": 512
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 168,
+                        "y": 256
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/player_walk_03.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 168,
+                        "y": 512
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 168,
+                        "y": 256
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "BootDJBooth",
+          "tags": "",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/prop_dj_booth.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 224,
+                        "y": 288
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 224,
+                        "y": 144
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -462,6 +726,91 @@
       "instances": [
         {
           "angle": 0,
+          "customSize": true,
+          "height": 720,
+          "keepRatio": true,
+          "layer": "",
+          "locked": true,
+          "name": "MenuBackdrop",
+          "persistentUuid": "ddg-menu-menubackdrop-0001",
+          "width": 1280,
+          "x": 0,
+          "y": 0,
+          "zOrder": 0,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 225,
+          "keepRatio": true,
+          "layer": "",
+          "locked": true,
+          "name": "MenuWall",
+          "persistentUuid": "ddg-menu-menuwall-0001",
+          "width": 150,
+          "x": 1100,
+          "y": 285,
+          "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 199,
+          "keepRatio": true,
+          "layer": "",
+          "locked": true,
+          "name": "MenuDJBooth",
+          "persistentUuid": "ddg-menu-menudjbooth-0001",
+          "width": 310,
+          "x": 900,
+          "y": 460,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 338,
+          "keepRatio": true,
+          "layer": "",
+          "locked": true,
+          "name": "MenuHero",
+          "persistentUuid": "ddg-menu-menuhero-0001",
+          "width": 190,
+          "x": 350,
+          "y": 470,
+          "zOrder": 3,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 120,
+          "keepRatio": true,
+          "layer": "",
+          "locked": true,
+          "name": "MenuPortrait",
+          "persistentUuid": "ddg-menu-menuportrait-0001",
+          "width": 120,
+          "x": 1000,
+          "y": 130,
+          "zOrder": 4,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
           "customSize": false,
           "height": 0,
           "keepRatio": true,
@@ -470,9 +819,9 @@
           "name": "MenuTitle",
           "persistentUuid": "ddg-00000002-4d3a-8c11-000000000001",
           "width": 0,
-          "x": 250,
-          "y": 220,
-          "zOrder": 1,
+          "x": 310,
+          "y": 105,
+          "zOrder": 8,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -487,9 +836,9 @@
           "name": "MenuSubtitle",
           "persistentUuid": "ddg-00000003-4d3a-8c11-000000000001",
           "width": 0,
-          "x": 360,
-          "y": 325,
-          "zOrder": 1,
+          "x": 350,
+          "y": 205,
+          "zOrder": 8,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -504,9 +853,9 @@
           "name": "StartText",
           "persistentUuid": "ddg-00000004-4d3a-8c11-000000000001",
           "width": 0,
-          "x": 520,
-          "y": 470,
-          "zOrder": 1,
+          "x": 510,
+          "y": 570,
+          "zOrder": 8,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -569,6 +918,297 @@
             "g": 230,
             "b": 224
           }
+        },
+        {
+          "name": "MenuBackdrop",
+          "tags": "",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/floor_00_limbo_marble.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256,
+                        "y": 512
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 256,
+                        "y": 256
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "MenuHero",
+          "tags": "",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "behaviors": [
+            {
+              "name": "TopDownMovement",
+              "type": "TopDownMovementBehavior::TopDownMovementBehavior",
+              "acceleration": 850,
+              "maxSpeed": 250,
+              "angularMaxSpeed": 300,
+              "deceleration": 1100,
+              "allowDiagonals": true,
+              "angleOffset": 0,
+              "customIsometryAngle": 30,
+              "ignoreDefaultControls": false,
+              "movementAngleOffset": 0,
+              "rotateObject": false,
+              "viewpoint": "TopDown"
+            }
+          ],
+          "animations": [
+            {
+              "name": "idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/player_idle_00.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 144,
+                        "y": 512
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 144,
+                        "y": 256
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "walk",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.11,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/player_walk_00.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 168,
+                        "y": 512
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 168,
+                        "y": 256
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/player_walk_01.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 168,
+                        "y": 512
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 168,
+                        "y": 256
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/player_walk_02.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 168,
+                        "y": 512
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 168,
+                        "y": 256
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/player_walk_03.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 168,
+                        "y": 512
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 168,
+                        "y": 256
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "MenuDJBooth",
+          "tags": "",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/prop_dj_booth.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 224,
+                        "y": 288
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 224,
+                        "y": 144
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "MenuWall",
+          "tags": "",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/wall_panel_gothic_niche.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 128,
+                        "y": 384
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 128,
+                        "y": 192
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "MenuPortrait",
+          "tags": "",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/hud_portrait_protagonist.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 128,
+                        "y": 128
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 128,
+                        "y": 128
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
