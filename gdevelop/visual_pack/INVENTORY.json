@@ -1,0 +1,2058 @@
+{
+  "package": "DEADBEAT DISCO — Visual Pack for GDevelop",
+  "source_repository": "SER-RGV/DEADBEAT-DISCOnew",
+  "source_branch": "main",
+  "source_commit": "d02dd8dd30295adf5b8c64a866d6a055c58483a6",
+  "total_files": 406,
+  "categories": {
+    "root": 2,
+    "bosses": 42,
+    "characters": 86,
+    "cinematics": 59,
+    "effects": 20,
+    "enemies": 24,
+    "environments": 9,
+    "fase01": 5,
+    "floors": 13,
+    "fonts": 2,
+    "logos": 2,
+    "pickups": 20,
+    "prefabs": 37,
+    "props": 34,
+    "ui": 25,
+    "walls": 10,
+    "weapons": 16
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "git_blob": "057101d0901ea0ca6eee303d5897f56135ac7c79",
+      "size_bytes": 169
+    },
+    {
+      "path": "bosses/boss_00_anden_attack.png",
+      "git_blob": "48d0a4e7f5f265a50fe4a8f01241235631605988",
+      "size_bytes": 113050
+    },
+    {
+      "path": "bosses/boss_00_anden_death.png",
+      "git_blob": "d7abbc9445e8977c074514a3c31dbb9cb50c4e38",
+      "size_bytes": 105987
+    },
+    {
+      "path": "bosses/boss_00_anden_hit.png",
+      "git_blob": "246334da99f140e8211c1e8cc2323d3213ae2850",
+      "size_bytes": 134118
+    },
+    {
+      "path": "bosses/boss_00_anden_idle.png",
+      "git_blob": "7e739cf57cc77520ebffddaed854618e3a1fb8c9",
+      "size_bytes": 85187
+    },
+    {
+      "path": "bosses/boss_01_magneta_attack.png",
+      "git_blob": "a66c63bbdda053bb61c0db0c9105b8dc553287e3",
+      "size_bytes": 119439
+    },
+    {
+      "path": "bosses/boss_01_magneta_death.png",
+      "git_blob": "5f2caadca75bde5bb5317fde5ba2d910236c0d99",
+      "size_bytes": 133779
+    },
+    {
+      "path": "bosses/boss_01_magneta_hit.png",
+      "git_blob": "d970bb3974b8459c130d7a47e3129a027b5bc83f",
+      "size_bytes": 121461
+    },
+    {
+      "path": "bosses/boss_01_magneta_idle.png",
+      "git_blob": "497189515c00435b98d05c597102856aabfa68cb",
+      "size_bytes": 99984
+    },
+    {
+      "path": "bosses/boss_02_bufe_attack.png",
+      "git_blob": "cb3eb8f5acca68f9689e4c8d975d76799acdf8be",
+      "size_bytes": 230524
+    },
+    {
+      "path": "bosses/boss_02_bufe_death.png",
+      "git_blob": "5864e34b4d1843ed7b30ac30902fe23c25b5b007",
+      "size_bytes": 84548
+    },
+    {
+      "path": "bosses/boss_02_bufe_hit.png",
+      "git_blob": "28578054ab0fa5f99783b226d7d71dc22731f868",
+      "size_bytes": 165791
+    },
+    {
+      "path": "bosses/boss_02_bufe_idle.png",
+      "git_blob": "6e54eebe452c643c8c5d22d0e01e9b957fe0237d",
+      "size_bytes": 170538
+    },
+    {
+      "path": "bosses/boss_03_cajero_attack.png",
+      "git_blob": "97d93e8bd72820314d822c70c2a5fb6eda4008a0",
+      "size_bytes": 148004
+    },
+    {
+      "path": "bosses/boss_03_cajero_death.png",
+      "git_blob": "fabe11df404f92732f54063e55eb68097f27c277",
+      "size_bytes": 118160
+    },
+    {
+      "path": "bosses/boss_03_cajero_hit.png",
+      "git_blob": "09d606e5e821e32ce4510321a0e37c5e01fe01cd",
+      "size_bytes": 158650
+    },
+    {
+      "path": "bosses/boss_03_cajero_idle.png",
+      "git_blob": "de4c72bd004faa396ffc22f950b1dc1d38674c69",
+      "size_bytes": 70221
+    },
+    {
+      "path": "bosses/boss_04_pogo_attack.png",
+      "git_blob": "7edc56e97a3f75a09870a7557a8fd4aa281166f3",
+      "size_bytes": 202789
+    },
+    {
+      "path": "bosses/boss_04_pogo_death.png",
+      "git_blob": "b968df31f98bb8ee42c81a8ddb275e051af9a912",
+      "size_bytes": 105985
+    },
+    {
+      "path": "bosses/boss_04_pogo_hit.png",
+      "git_blob": "cc13c4db96d8b9b04c39b159161e43a516f70898",
+      "size_bytes": 109843
+    },
+    {
+      "path": "bosses/boss_04_pogo_idle.png",
+      "git_blob": "89196f80470bca9b67f642b024f7e074a278a4cd",
+      "size_bytes": 192393
+    },
+    {
+      "path": "bosses/boss_05_oficiante_attack.png",
+      "git_blob": "2b3a3724b1602248b4b3fd101f0b7db991ba4e09",
+      "size_bytes": 99533
+    },
+    {
+      "path": "bosses/boss_05_oficiante_death.png",
+      "git_blob": "fcfc001a8b8d58a20cc583aedfc0a3a9555b8c03",
+      "size_bytes": 83648
+    },
+    {
+      "path": "bosses/boss_05_oficiante_hit.png",
+      "git_blob": "f3dea15ae68a5f05784c3c2fb068f4ec3a7f1057",
+      "size_bytes": 93569
+    },
+    {
+      "path": "bosses/boss_05_oficiante_idle.png",
+      "git_blob": "b2343eb4e805af6b359b29bf05a394c7d1088b76",
+      "size_bytes": 133818
+    },
+    {
+      "path": "bosses/boss_06_matarife_attack.png",
+      "git_blob": "6af7a982e2005c87a90d3733a423beeb9b0ba3a8",
+      "size_bytes": 91532
+    },
+    {
+      "path": "bosses/boss_06_matarife_death.png",
+      "git_blob": "cb10fa1db437caf41695956ab57cea380c733419",
+      "size_bytes": 120883
+    },
+    {
+      "path": "bosses/boss_06_matarife_hit.png",
+      "git_blob": "a62cde6707440469675f6252553a4adcfcd4bb3f",
+      "size_bytes": 104685
+    },
+    {
+      "path": "bosses/boss_06_matarife_idle.png",
+      "git_blob": "4ebab2af413bcf82ac40ca851f0b8df17de68c86",
+      "size_bytes": 231080
+    },
+    {
+      "path": "bosses/boss_07_imitador_attack.png",
+      "git_blob": "cf7b8767644d2d3fc1992096e763b86112f09932",
+      "size_bytes": 156512
+    },
+    {
+      "path": "bosses/boss_07_imitador_death.png",
+      "git_blob": "d4b52fd37b5b67d0b1f13c8cef7773bb307c26db",
+      "size_bytes": 88218
+    },
+    {
+      "path": "bosses/boss_07_imitador_hit.png",
+      "git_blob": "f546bf66e7a1b231fc6b2bbdcd1b067b09ccf67f",
+      "size_bytes": 87678
+    },
+    {
+      "path": "bosses/boss_07_imitador_idle.png",
+      "git_blob": "da8de0b67bec223868099fcee124b04acd079a16",
+      "size_bytes": 78489
+    },
+    {
+      "path": "bosses/boss_08_traidor_attack.png",
+      "git_blob": "58ba7cf8cc0fcd38ef97e67d31abba8fa5a51b19",
+      "size_bytes": 79764
+    },
+    {
+      "path": "bosses/boss_08_traidor_death.png",
+      "git_blob": "c7e6f0a04dc56213b2e26cba3dcdba842f4ff13a",
+      "size_bytes": 113706
+    },
+    {
+      "path": "bosses/boss_08_traidor_hit.png",
+      "git_blob": "1c25092ce38a0ae93e5e84787075b86c9e89560f",
+      "size_bytes": 118858
+    },
+    {
+      "path": "bosses/boss_08_traidor_idle.png",
+      "git_blob": "a1379eb37ceb7cc7d288552bdd08e367f67baf7a",
+      "size_bytes": 236986
+    },
+    {
+      "path": "bosses/boss_09_nucleo_attack.png",
+      "git_blob": "5ef4208c90f4f6826094b789c01a3e39bb5fbcf4",
+      "size_bytes": 109964
+    },
+    {
+      "path": "bosses/boss_09_nucleo_death.png",
+      "git_blob": "82714078f70b80dd1d7f197421324c383d619736",
+      "size_bytes": 126525
+    },
+    {
+      "path": "bosses/boss_09_nucleo_hit.png",
+      "git_blob": "47851b7cfb08787064e01101186e8a72b93e4875",
+      "size_bytes": 141220
+    },
+    {
+      "path": "bosses/boss_09_nucleo_idle.png",
+      "git_blob": "fc75054d6023b09c9e08e6ea5661ce42cd44e9fa",
+      "size_bytes": 150010
+    },
+    {
+      "path": "bosses/boss_10_arquitecto_attack.png",
+      "git_blob": "559bf798cb0b4e1f9422f1f470b37c0c90c3afe9",
+      "size_bytes": 66175
+    },
+    {
+      "path": "bosses/boss_10_arquitecto_idle.png",
+      "git_blob": "b4f93c362f8d4e684e14c09c7c2442b95c9192c1",
+      "size_bytes": 171585
+    },
+    {
+      "path": "characters/companion_drone_ally.png",
+      "git_blob": "9825d46bbc9f4fd061debe20b90b02c06476e9be",
+      "size_bytes": 23219
+    },
+    {
+      "path": "characters/npc_armorer_hub.png",
+      "git_blob": "cf973952b6a0993f4890bd14ce29d22818f5ca88",
+      "size_bytes": 53664
+    },
+    {
+      "path": "characters/npc_bartender_hub.png",
+      "git_blob": "e56d2e7eb25d3bda1fe15ff6c39fccd5bd2f1a05",
+      "size_bytes": 24027
+    },
+    {
+      "path": "characters/npc_dj_booth_world.png",
+      "git_blob": "f97605510e22c60421f9fbf174a70bf8741eff78",
+      "size_bytes": 35928
+    },
+    {
+      "path": "characters/outfits/apocalypse/aim.png",
+      "git_blob": "be56f84276e20ec1d68602d107757e876b041d3f",
+      "size_bytes": 162902
+    },
+    {
+      "path": "characters/outfits/apocalypse/death.png",
+      "git_blob": "61d677c87c8b35a50814ba8aa1d156fec4379fb9",
+      "size_bytes": 214235
+    },
+    {
+      "path": "characters/outfits/apocalypse/hurt.png",
+      "git_blob": "c9c22597e874507bb830f340378065e6b6aa1090",
+      "size_bytes": 174542
+    },
+    {
+      "path": "characters/outfits/apocalypse/idle.png",
+      "git_blob": "9aeaabc5a780183ca7d65e49082af39fcff8fa16",
+      "size_bytes": 168166
+    },
+    {
+      "path": "characters/outfits/apocalypse/roll.png",
+      "git_blob": "f7540707ce15c48ec077f49728d836b0d276e84e",
+      "size_bytes": 150281
+    },
+    {
+      "path": "characters/outfits/apocalypse/showcase.png",
+      "git_blob": "9ebd01ba35c4c585a4f0e5178d0e1e4648b36ca9",
+      "size_bytes": 591053
+    },
+    {
+      "path": "characters/outfits/apocalypse/walk_a.png",
+      "git_blob": "7efb724e9efa896646402ea340d5bb353878cf19",
+      "size_bytes": 163911
+    },
+    {
+      "path": "characters/outfits/fightclub/aim.png",
+      "git_blob": "001895e53ef6d9cdb782f12eec3c402aae77ad06",
+      "size_bytes": 94297
+    },
+    {
+      "path": "characters/outfits/fightclub/death.png",
+      "git_blob": "fd094611ece6c6e787e9f5c52065ec25fc6c3689",
+      "size_bytes": 180184
+    },
+    {
+      "path": "characters/outfits/fightclub/hurt.png",
+      "git_blob": "05d40eeac4b6390de9c58e8a7420ff054316e890",
+      "size_bytes": 133925
+    },
+    {
+      "path": "characters/outfits/fightclub/idle.png",
+      "git_blob": "dbac22faa11e31b2ceba061287d037493737fe94",
+      "size_bytes": 88818
+    },
+    {
+      "path": "characters/outfits/fightclub/roll.png",
+      "git_blob": "f3c10df7a3366834505ea86cec01583249e42357",
+      "size_bytes": 173975
+    },
+    {
+      "path": "characters/outfits/fightclub/showcase.png",
+      "git_blob": "b10b6f3f84de8c8a2ef6d021490a2060692f15f2",
+      "size_bytes": 394463
+    },
+    {
+      "path": "characters/outfits/fightclub/walk_a.png",
+      "git_blob": "c9c138b680e9652364c3c568461d79f641d48d73",
+      "size_bytes": 105426
+    },
+    {
+      "path": "characters/outfits/gunslinger/aim.png",
+      "git_blob": "fcbd0ad112bdfd362aea20b8ce23ea39c572428c",
+      "size_bytes": 96795
+    },
+    {
+      "path": "characters/outfits/gunslinger/death.png",
+      "git_blob": "ea23e80a9f338196a8c50fd72c4239390ba04f21",
+      "size_bytes": 189428
+    },
+    {
+      "path": "characters/outfits/gunslinger/hurt.png",
+      "git_blob": "e24ed028c17deb1cdfa977c37d0f6d1ab3708ccf",
+      "size_bytes": 120043
+    },
+    {
+      "path": "characters/outfits/gunslinger/idle.png",
+      "git_blob": "84c7480a5808b62860ededc0cf56701c87573f2d",
+      "size_bytes": 94026
+    },
+    {
+      "path": "characters/outfits/gunslinger/roll.png",
+      "git_blob": "8996fa40885e191468836c41506de298d77244c7",
+      "size_bytes": 182454
+    },
+    {
+      "path": "characters/outfits/gunslinger/showcase.png",
+      "git_blob": "0c94147a93f228e5852864f940e7d67282c9581a",
+      "size_bytes": 388194
+    },
+    {
+      "path": "characters/outfits/gunslinger/walk_a.png",
+      "git_blob": "3ce1516357b46b36a8743a3d4129598b99d324e5",
+      "size_bytes": 116177
+    },
+    {
+      "path": "characters/outfits/kitchenriot/aim.png",
+      "git_blob": "474660093dabbf8244c465317d51fddb28d5a7a3",
+      "size_bytes": 101987
+    },
+    {
+      "path": "characters/outfits/kitchenriot/death.png",
+      "git_blob": "414904afe83c8ce6f869d7a14aec794f014e31ac",
+      "size_bytes": 180923
+    },
+    {
+      "path": "characters/outfits/kitchenriot/hurt.png",
+      "git_blob": "bb373e2627df64c1872a2518fce4bfb5b0ba5d77",
+      "size_bytes": 120012
+    },
+    {
+      "path": "characters/outfits/kitchenriot/idle.png",
+      "git_blob": "b0894ebeecb82e8d65a04b5559c2ac97fef6e2b3",
+      "size_bytes": 90149
+    },
+    {
+      "path": "characters/outfits/kitchenriot/roll.png",
+      "git_blob": "3b63489ea6e01904a1ad645066ae53a43fcd0cf6",
+      "size_bytes": 121683
+    },
+    {
+      "path": "characters/outfits/kitchenriot/showcase.png",
+      "git_blob": "223ab20828e119fa1b36e6ccd74c3db069ea216c",
+      "size_bytes": 391865
+    },
+    {
+      "path": "characters/outfits/kitchenriot/walk_a.png",
+      "git_blob": "8afa912b2a2ef591c269ebd6c45cc5d0c6bd0b09",
+      "size_bytes": 104909
+    },
+    {
+      "path": "characters/outfits/original/aim.png",
+      "git_blob": "b898af48add14239ecc0c5a185ed4c6244c06523",
+      "size_bytes": 88030
+    },
+    {
+      "path": "characters/outfits/original/death.png",
+      "git_blob": "7709e5a9201842081db8ac9abae668511564d520",
+      "size_bytes": 162848
+    },
+    {
+      "path": "characters/outfits/original/hurt.png",
+      "git_blob": "089ccbc5e39856e25af78b5bd01cd9821a39e753",
+      "size_bytes": 110396
+    },
+    {
+      "path": "characters/outfits/original/idle.png",
+      "git_blob": "7c309388de265d202bcdcc7240d61ff71228840a",
+      "size_bytes": 81261
+    },
+    {
+      "path": "characters/outfits/original/roll.png",
+      "git_blob": "0672be8ff5e4854df4c9b123dda6fabdb0d3dff6",
+      "size_bytes": 173286
+    },
+    {
+      "path": "characters/outfits/original/showcase.png",
+      "git_blob": "862b861b750e253cf3946886aab53230723e0855",
+      "size_bytes": 415312
+    },
+    {
+      "path": "characters/outfits/original/walk_a.png",
+      "git_blob": "2f1c5dac592f38d04e5cc9efb1a146582d867cf9",
+      "size_bytes": 105245
+    },
+    {
+      "path": "characters/outfits/rapture/aim.png",
+      "git_blob": "3d58d4e84ce982de1398580989d804597b3b895d",
+      "size_bytes": 87999
+    },
+    {
+      "path": "characters/outfits/rapture/death.png",
+      "git_blob": "704beb24a0c75d546230f5e99479837647f7e1a9",
+      "size_bytes": 178469
+    },
+    {
+      "path": "characters/outfits/rapture/hurt.png",
+      "git_blob": "82c83d195091888bd157384c0e0ddd2971db9ec4",
+      "size_bytes": 101291
+    },
+    {
+      "path": "characters/outfits/rapture/idle.png",
+      "git_blob": "eec3948bc7bf03c0da2b7fccdc687ec2fed8f470",
+      "size_bytes": 75814
+    },
+    {
+      "path": "characters/outfits/rapture/roll.png",
+      "git_blob": "286776e04c51afd09b108875c1773dc27a41e2f4",
+      "size_bytes": 160668
+    },
+    {
+      "path": "characters/outfits/rapture/showcase.png",
+      "git_blob": "b8a4574fd10563078b3c5aee6cb3fee57d7b4c4f",
+      "size_bytes": 367717
+    },
+    {
+      "path": "characters/outfits/rapture/walk_a.png",
+      "git_blob": "beae37919feaeeee76a5a3238e2f13ced87d3b55",
+      "size_bytes": 97013
+    },
+    {
+      "path": "characters/outfits/shadow/aim.png",
+      "git_blob": "cd536473e1c211f9265b9b6e171720aeb0d6f226",
+      "size_bytes": 103143
+    },
+    {
+      "path": "characters/outfits/shadow/death.png",
+      "git_blob": "f40e3e397e41d0b9baefa3b705d9335a317c9527",
+      "size_bytes": 193440
+    },
+    {
+      "path": "characters/outfits/shadow/hurt.png",
+      "git_blob": "d17b5f54186be7109fc693003f194627c8ccc562",
+      "size_bytes": 136738
+    },
+    {
+      "path": "characters/outfits/shadow/idle.png",
+      "git_blob": "7e32c3e2f02a0e42e66d78ef1660a473e3893d44",
+      "size_bytes": 89617
+    },
+    {
+      "path": "characters/outfits/shadow/roll.png",
+      "git_blob": "00a6a531b336eee5d7090b8eaa1c328ffca60645",
+      "size_bytes": 155718
+    },
+    {
+      "path": "characters/outfits/shadow/showcase.png",
+      "git_blob": "f747933e246dfae3982ef9f8540c1add8bf92ffe",
+      "size_bytes": 433640
+    },
+    {
+      "path": "characters/outfits/shadow/walk_a.png",
+      "git_blob": "355f9fefce5daef207a52c09af00f2b28f7fe686",
+      "size_bytes": 117374
+    },
+    {
+      "path": "characters/outfits/streetart/aim.png",
+      "git_blob": "0946765102b00cd1c03fd7ce4aa5688bc110fd28",
+      "size_bytes": 106076
+    },
+    {
+      "path": "characters/outfits/streetart/death.png",
+      "git_blob": "245b095d290931aed767ab87d5677ef40e70096d",
+      "size_bytes": 211958
+    },
+    {
+      "path": "characters/outfits/streetart/hurt.png",
+      "git_blob": "8b7a29ed1833b830c44db311596962501539e117",
+      "size_bytes": 133330
+    },
+    {
+      "path": "characters/outfits/streetart/idle.png",
+      "git_blob": "83f62c4005c7e89d6efd5ef7951ed0679720f99a",
+      "size_bytes": 95766
+    },
+    {
+      "path": "characters/outfits/streetart/roll.png",
+      "git_blob": "84141028e1159d19305525af603bb7d28081ffc3",
+      "size_bytes": 182963
+    },
+    {
+      "path": "characters/outfits/streetart/showcase.png",
+      "git_blob": "74a4601366dd87c9e2bdcbdae9030ff4c676fb6e",
+      "size_bytes": 450753
+    },
+    {
+      "path": "characters/outfits/streetart/walk_a.png",
+      "git_blob": "7eaf332996e70d40f4bef25de975a0bdd4844086",
+      "size_bytes": 114300
+    },
+    {
+      "path": "characters/player_aim_down_01.png",
+      "git_blob": "066ffa40ef26be1656e1d22c27066a3bf1c16c58",
+      "size_bytes": 111504
+    },
+    {
+      "path": "characters/player_aim_down_02.png",
+      "git_blob": "e583f0856314cfe1b0cb8bd49c3cd79293b80c14",
+      "size_bytes": 114662
+    },
+    {
+      "path": "characters/player_aim_down_02_arms.png",
+      "git_blob": "398ef2592899566eaf9337461b755246b2c3ce60",
+      "size_bytes": 11660
+    },
+    {
+      "path": "characters/player_aim_down_03.png",
+      "git_blob": "4211bf4486d2c58c671f1c6cb1c0f65d0840e796",
+      "size_bytes": 105589
+    },
+    {
+      "path": "characters/player_aim_down_03_arms.png",
+      "git_blob": "47583875931443aeb59c2e975d4706b79bf92780",
+      "size_bytes": 10160
+    },
+    {
+      "path": "characters/player_aim_up_01.png",
+      "git_blob": "49e856a5f70033b1b513bbba3342ccc28ac35d65",
+      "size_bytes": 115724
+    },
+    {
+      "path": "characters/player_aim_up_02.png",
+      "git_blob": "a13919cf94fb01aa95dfacaf78dd61b22a334a70",
+      "size_bytes": 110938
+    },
+    {
+      "path": "characters/player_aim_up_03.png",
+      "git_blob": "94aad48e10e83d240d1c079bc6ebaab2450a6b44",
+      "size_bytes": 101419
+    },
+    {
+      "path": "characters/player_boost_00.png",
+      "git_blob": "72d806a1e74c7d68c2ceee0a8d45d035fa2dece3",
+      "size_bytes": 187729
+    },
+    {
+      "path": "characters/player_death_00.png",
+      "git_blob": "55e0fdf824bc218653b02224916d259e8bc16d4f",
+      "size_bytes": 118023
+    },
+    {
+      "path": "characters/player_fire2.png",
+      "git_blob": "5113089576dcf5aa8b73ab7412e1e703bb9acd04",
+      "size_bytes": 121580
+    },
+    {
+      "path": "characters/player_firehip.png",
+      "git_blob": "88c7566428fd11da5bdc5db0d58487b51327a9fc",
+      "size_bytes": 121086
+    },
+    {
+      "path": "characters/player_firehip_arms.png",
+      "git_blob": "a4078558ad75f277e9a4519ff0459e0c8858121f",
+      "size_bytes": 14415
+    },
+    {
+      "path": "characters/player_hurt_00.png",
+      "git_blob": "b3d4dab61a1c8f472a3bec875cadc27a157ad03d",
+      "size_bytes": 106676
+    },
+    {
+      "path": "characters/player_idle_00.png",
+      "git_blob": "d601660e8fb94bd9fd1142718bf78140de964ff7",
+      "size_bytes": 107675
+    },
+    {
+      "path": "characters/player_roll_00.png",
+      "git_blob": "bfb89b713c76195b9aa9c5f15f101f98021b33ff",
+      "size_bytes": 121274
+    },
+    {
+      "path": "characters/player_shoot_00.png",
+      "git_blob": "6b542b5c99977d2c389120e3dc207669b3aa7919",
+      "size_bytes": 110311
+    },
+    {
+      "path": "characters/player_walk_00.png",
+      "git_blob": "9f76a87e3533e8b3881041bd659e050204a0541f",
+      "size_bytes": 123682
+    },
+    {
+      "path": "characters/player_walk_01.png",
+      "git_blob": "7ae61d0ebb9c5409d78cdab94484802a907dd9e8",
+      "size_bytes": 116823
+    },
+    {
+      "path": "characters/player_walk_02.png",
+      "git_blob": "b88641907814904e6b1e025dc3b78c1d67d36e16",
+      "size_bytes": 114374
+    },
+    {
+      "path": "characters/player_walk_03.png",
+      "git_blob": "9fa9d441688e6c8521131703eca05fab3e796c21",
+      "size_bytes": 120720
+    },
+    {
+      "path": "characters/protagonist_master/descent/pm_descent_back.png",
+      "git_blob": "c41dfb4a07a76c6732ed7f8b7f7eeb75e5fa6f9a",
+      "size_bytes": 116825
+    },
+    {
+      "path": "characters/protagonist_master/fidelidad/pm_idle_fid_00.png",
+      "git_blob": "85d6b8e46e9b90540d8070661b14981639b1f132",
+      "size_bytes": 88118
+    },
+    {
+      "path": "characters/protagonist_master/walk/pm_walk_00.png",
+      "git_blob": "7ebf78e2921f5ceeda8f58f5d0466dc2fe6949d0",
+      "size_bytes": 107282
+    },
+    {
+      "path": "characters/protagonist_master/walk/pm_walk_01.png",
+      "git_blob": "e7b3691c2b1ef7d4afb5b835b64addca57a133ed",
+      "size_bytes": 112321
+    },
+    {
+      "path": "characters/protagonist_master/walk/pm_walk_02.png",
+      "git_blob": "7044c45e841ab78b2fadf7e00ac57859b6d5c8db",
+      "size_bytes": 107888
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg01_city/01_sky_moon_atmosphere.png",
+      "git_blob": "337ba53d8cba56a3a25b34576a2e09ebe891aff8",
+      "size_bytes": 1909001
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg01_city/02_gothic_skyline_architecture.png",
+      "git_blob": "978b76c17a1d9c644f08c6e7be76e91c1ce19ac9",
+      "size_bytes": 1966547
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg01_city/03_foreground_industrial_pipes.png",
+      "git_blob": "978b76c17a1d9c644f08c6e7be76e91c1ce19ac9",
+      "size_bytes": 1966547
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg01_city/cine_bg01_city.png",
+      "git_blob": "e2964c9241b40c8f77fa55573efe1769a6a3719b",
+      "size_bytes": 3231003
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg02_club_exterior/01_gothic_cathedral_facade.png",
+      "git_blob": "09e2ad1a7530197a4c36cb0233a753657d867e10",
+      "size_bytes": 1974562
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg02_club_exterior/02_portal_speakers_entrance.png",
+      "git_blob": "f782ae0f4d360dbdf6e45271ed9c3f7950ac46ae",
+      "size_bytes": 2037148
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg02_club_exterior/03_wet_pavement_reflections.png",
+      "git_blob": "f782ae0f4d360dbdf6e45271ed9c3f7950ac46ae",
+      "size_bytes": 2037148
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg02_club_exterior/cine_bg02_club_exterior.png",
+      "git_blob": "3cc1f99382aeca0b13cb987c9e1f9db51f74ba18",
+      "size_bytes": 3356849
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg03_entrance/01_vaulted_hallway_depth.png",
+      "git_blob": "ecf5722cb24d229c5355aeeac5badf8de407a5d9",
+      "size_bytes": 1970663
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg03_entrance/02_midground_columns_banners.png",
+      "git_blob": "162f1b0e2b8e01b59caf4d1880b3d89a29aad5b0",
+      "size_bytes": 2034034
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg03_entrance/03_foreground_pillars_occlusion.png",
+      "git_blob": "162f1b0e2b8e01b59caf4d1880b3d89a29aad5b0",
+      "size_bytes": 2034034
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg03_entrance/cine_bg03_entrance.png",
+      "git_blob": "165884dc80c80f9c3dc20cca4cbccfe989012de2",
+      "size_bytes": 3352755
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg04_main_hall/01_cathedral_nave_vaults.png",
+      "git_blob": "a21107cf23d13b20350463210747664446e97656",
+      "size_bytes": 2032839
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg04_main_hall/02_laser_beams_equalizer.png",
+      "git_blob": "61dd393999380cedb266979ce528388c6e608f45",
+      "size_bytes": 2091450
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg04_main_hall/03_chandeliers_stage_framing.png",
+      "git_blob": "61dd393999380cedb266979ce528388c6e608f45",
+      "size_bytes": 2091450
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg04_main_hall/cine_bg04_main_hall.png",
+      "git_blob": "debaa59ba9ab511b3ff0d60c6a15e73c1906ed5f",
+      "size_bytes": 3440663
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg05_dancefloor/01_astrological_dancefloor_grid.png",
+      "git_blob": "a5b4d7e62f96891208954116402034b6f745c774",
+      "size_bytes": 2058079
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg05_dancefloor/02_sound_towers_dj_stage.png",
+      "git_blob": "2c41fea577494f06e4ad03fb931f15a330546189",
+      "size_bytes": 2122561
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg05_dancefloor/03_tables_foreground_ambient.png",
+      "git_blob": "2c41fea577494f06e4ad03fb931f15a330546189",
+      "size_bytes": 2122561
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg05_dancefloor/cine_bg05_dancefloor.png",
+      "git_blob": "3022fc5426897edabf4ec56ad3f0a102515a88a5",
+      "size_bytes": 3496403
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg06_hero/01_axial_portal_rosette.png",
+      "git_blob": "e52ffd4459d70d1366f69de31d164039e1c15e22",
+      "size_bytes": 1806135
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg06_hero/02_hero_rimlight_spotlight.png",
+      "git_blob": "fb6f2aae9b104201efd743943a0e1a9925ecbcba",
+      "size_bytes": 1857410
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg06_hero/03_flanking_speakers_framing.png",
+      "git_blob": "fb6f2aae9b104201efd743943a0e1a9925ecbcba",
+      "size_bytes": 1857410
+    },
+    {
+      "path": "cinematics/backgrounds/final/cine_bg06_hero/cine_bg06_hero.png",
+      "git_blob": "693b8a5e51a8c0aba9412e45b9a8801f007735ed",
+      "size_bytes": 3053737
+    },
+    {
+      "path": "cinematics/characters/protagonist/hero_idle_00.png",
+      "git_blob": "23d9a66e3a697d6b6f164ca6479f02093a5a07d3",
+      "size_bytes": 106403
+    },
+    {
+      "path": "cinematics/characters/protagonist/hero_shoot_00.png",
+      "git_blob": "d0e75b11f17804d15668d6b945d6b585f5a1cc3f",
+      "size_bytes": 108879
+    },
+    {
+      "path": "cinematics/characters/protagonist/hero_walk_00.png",
+      "git_blob": "a844d9aaf882edd0777efc5df94a65929853b9ea",
+      "size_bytes": 119702
+    },
+    {
+      "path": "cinematics/characters/protagonist/hero_walk_01.png",
+      "git_blob": "0119e77ebac7de72713908d176c97f594343850e",
+      "size_bytes": 112694
+    },
+    {
+      "path": "cinematics/characters/protagonist/hero_walk_02.png",
+      "git_blob": "910033e4d0adcf93f917364783c78bf123cb99ee",
+      "size_bytes": 108459
+    },
+    {
+      "path": "cinematics/characters/protagonist/hero_walk_03.png",
+      "git_blob": "a4393e00ff3becf7f1c044bf7cd9e11715941bf9",
+      "size_bytes": 115056
+    },
+    {
+      "path": "cinematics/cine_circle_00_hub.png",
+      "git_blob": "898cabb7406d473783fb47a1db447fb2b6707098",
+      "size_bytes": 709845
+    },
+    {
+      "path": "cinematics/cine_circle_01_lujuria.png",
+      "git_blob": "3be46ba6e5c2fca49feea6ad3d8a656949a11da8",
+      "size_bytes": 584221
+    },
+    {
+      "path": "cinematics/cine_circle_02_gula.png",
+      "git_blob": "d41bce93adece906464a1d243db806fc4979e2d8",
+      "size_bytes": 541834
+    },
+    {
+      "path": "cinematics/cine_circle_03_avaricia.png",
+      "git_blob": "2a7473d453a138c60fe53e36818a5d31ad864cc6",
+      "size_bytes": 653412
+    },
+    {
+      "path": "cinematics/cine_circle_04_ira.png",
+      "git_blob": "2098b66b01997259025e20083b11a6a2c8ad7a44",
+      "size_bytes": 456015
+    },
+    {
+      "path": "cinematics/cine_circle_05_herejia.png",
+      "git_blob": "ea3a1a5b4397babe8ea680b01a887235d449a1f4",
+      "size_bytes": 555030
+    },
+    {
+      "path": "cinematics/cine_circle_06_violencia.png",
+      "git_blob": "8ecf61d8ba938848d53268cdf10cf3e0b9336317",
+      "size_bytes": 485002
+    },
+    {
+      "path": "cinematics/cine_circle_07_fraude.png",
+      "git_blob": "678dbc7fdbd347a0bdadf9c8c75c599d1134c604",
+      "size_bytes": 484879
+    },
+    {
+      "path": "cinematics/cine_circle_08_traicion.png",
+      "git_blob": "3e4334c6331c1b395e6e908da4b01fafbad26cce",
+      "size_bytes": 644796
+    },
+    {
+      "path": "cinematics/cine_circle_09_nucleo.png",
+      "git_blob": "5100ac7764e6bd94795753eb39d18307b9412e1e",
+      "size_bytes": 640070
+    },
+    {
+      "path": "cinematics/cine_intro_club_panorama.png",
+      "git_blob": "7d604c300a7cfda7cb8d370ea699b2ad15cbdf0f",
+      "size_bytes": 1156240
+    },
+    {
+      "path": "cinematics/effects/effect_anamorphic_flare.png",
+      "git_blob": "91540b0d0d08647e07439068f78d778767998004",
+      "size_bytes": 39308
+    },
+    {
+      "path": "cinematics/effects/effect_dust_particles.png",
+      "git_blob": "d2ce1e551f13e9c779d27900c2d18fee2f33c8cd",
+      "size_bytes": 12496
+    },
+    {
+      "path": "cinematics/logos/logo_deadbeat_cinematic.png",
+      "git_blob": "199707991835b464f53f9f70b647b4a5d07e2f71",
+      "size_bytes": 222080
+    },
+    {
+      "path": "cinematics/overlays/overlay_vignette_gothic.png",
+      "git_blob": "3d8b8a35290c0ae6db1a8125bc01bd0318a7815d",
+      "size_bytes": 120049
+    },
+    {
+      "path": "cinematics/restart/character_master/protagonist_master_crop_arm_tattoos.png",
+      "git_blob": "5cecdf1134ec0d3bf4ce91f4c12141748d4c05da",
+      "size_bytes": 341856
+    },
+    {
+      "path": "cinematics/restart/character_master/protagonist_master_crop_face.png",
+      "git_blob": "6882748a979da951aefd39bfe6d917373ef08b4a",
+      "size_bytes": 194069
+    },
+    {
+      "path": "cinematics/restart/character_master/protagonist_master_crop_hero.png",
+      "git_blob": "8724bcd6056411531c14038df7c5154d47948025",
+      "size_bytes": 1302881
+    },
+    {
+      "path": "cinematics/restart/opening/mc_01_station.jpg",
+      "git_blob": "1471c36a18701c45f345dfd79202c5b5b6004628",
+      "size_bytes": 477381
+    },
+    {
+      "path": "cinematics/restart/opening/mc_03_nine.jpg",
+      "git_blob": "6ae4cff9dce19590ea30d98861babe12a46cd071",
+      "size_bytes": 494890
+    },
+    {
+      "path": "cinematics/restart/opening/mc_04_doors.jpg",
+      "git_blob": "3d6cd26cdeb967ecfdc19952283338ea08f97de5",
+      "size_bytes": 518947
+    },
+    {
+      "path": "cinematics/restart/opening/mc_07_pit.jpg",
+      "git_blob": "6a24d34a86505e693b9aa59af8b1101ee1f9cfe1",
+      "size_bytes": 341055
+    },
+    {
+      "path": "cinematics/restart/opening/op_01_vinyl.jpg",
+      "git_blob": "d4dae00df202e810b2262a4d122e6f95fa00552c",
+      "size_bytes": 300028
+    },
+    {
+      "path": "cinematics/restart/opening/op_02_tower.jpg",
+      "git_blob": "ed9194fc90566ca2751cecd0073395e65503c5de",
+      "size_bytes": 372670
+    },
+    {
+      "path": "cinematics/restart/opening/op_03_dancefloor.jpg",
+      "git_blob": "1d4157862558aad6af2837449e6452232d5257a8",
+      "size_bytes": 499116
+    },
+    {
+      "path": "cinematics/restart/opening/op_04a_tempo_hand.jpg",
+      "git_blob": "2986614cae951e9cedc4dc17ab953ae5bf513e2e",
+      "size_bytes": 495170
+    },
+    {
+      "path": "cinematics/restart/opening/op_04b_smiles.jpg",
+      "git_blob": "dd16428436ab248bace1b6846514a2c250eb325b",
+      "size_bytes": 496826
+    },
+    {
+      "path": "cinematics/restart/opening/op_05a_boots.jpg",
+      "git_blob": "56185a7c5f4a0633d25c352c6557740fc53eaf16",
+      "size_bytes": 263143
+    },
+    {
+      "path": "cinematics/restart/opening/op_hat.png",
+      "git_blob": "13d22ce9a146ebd6b34db96a650ffb7c1c477a84",
+      "size_bytes": 68323
+    },
+    {
+      "path": "effects/proj_cryo.png",
+      "git_blob": "668a002193bbc8971f116b47ff5f6f201f5f3035",
+      "size_bytes": 10389
+    },
+    {
+      "path": "effects/proj_flame.png",
+      "git_blob": "f9d205ffe9f6f477eb2d129c991caf1f22013f72",
+      "size_bytes": 8987
+    },
+    {
+      "path": "effects/proj_heavy.png",
+      "git_blob": "d2e32371afcf937a975360f0f5cda6f521bc95ac",
+      "size_bytes": 14742
+    },
+    {
+      "path": "effects/proj_homing.png",
+      "git_blob": "783283d1458a4056eb3bf0f10b8dfa1574a792ea",
+      "size_bytes": 15896
+    },
+    {
+      "path": "effects/proj_lane.png",
+      "git_blob": "d94fae8b7447a5f7b7f2b421daf5d221e53b6e0c",
+      "size_bytes": 12191
+    },
+    {
+      "path": "effects/proj_pellet.png",
+      "git_blob": "defdcc8ad7d2063ce6d8961825e93e45918917f6",
+      "size_bytes": 8934
+    },
+    {
+      "path": "effects/proj_plasma.png",
+      "git_blob": "1b5f62a1b6db12c622060267e964a556c0c977a2",
+      "size_bytes": 9472
+    },
+    {
+      "path": "effects/proj_rail.png",
+      "git_blob": "c6ddf8c1e1d8ddaec8bd5e3033dd1c3aafff33fb",
+      "size_bytes": 6369
+    },
+    {
+      "path": "effects/proj_ricochet.png",
+      "git_blob": "a230db11fa4a5300393a1f4cf3e8e6888b501d20",
+      "size_bytes": 9006
+    },
+    {
+      "path": "effects/proj_slug.png",
+      "git_blob": "7b79b2e0d156c4ef7464f396ac791a7dbcb42a3b",
+      "size_bytes": 5242
+    },
+    {
+      "path": "effects/vfx_explosion_inferno.png",
+      "git_blob": "e523265f9ddb802fb4113ea8ddf53f8e4e1c0e1a",
+      "size_bytes": 67115
+    },
+    {
+      "path": "effects/vfx_fire_plume.png",
+      "git_blob": "dd7b92c5f6488bc63c0c2b73a7ab33cf576a6cb2",
+      "size_bytes": 23488
+    },
+    {
+      "path": "effects/vfx_impact_plasma.png",
+      "git_blob": "be2042bab33b38718992c27043a7d03a9df8ee7c",
+      "size_bytes": 22282
+    },
+    {
+      "path": "effects/vfx_impact_spark.png",
+      "git_blob": "d32956e8501fee9c3551dcecffb9832817bc39cf",
+      "size_bytes": 31543
+    },
+    {
+      "path": "effects/vfx_lightning_purple.png",
+      "git_blob": "8ce8c98adb58bd73a238c6ae1373e3a011f33316",
+      "size_bytes": 19166
+    },
+    {
+      "path": "effects/vfx_muzzle_gold.png",
+      "git_blob": "be1bb26f040198481d8bcf18b8385eb680fdbf8f",
+      "size_bytes": 17363
+    },
+    {
+      "path": "effects/vfx_muzzle_plasma.png",
+      "git_blob": "b72dbe419ceecced8f8c3e159b31a3102c3bda83",
+      "size_bytes": 17734
+    },
+    {
+      "path": "effects/vfx_shockwave_magenta.png",
+      "git_blob": "893eaf55ab9820301ac3eff69a22a6e87337831c",
+      "size_bytes": 58653
+    },
+    {
+      "path": "effects/vfx_smoke_cloud.png",
+      "git_blob": "c7175e9cb67352cdc9f40b81a722ce39e8958b54",
+      "size_bytes": 29472
+    },
+    {
+      "path": "effects/vfx_soul_flame.png",
+      "git_blob": "f752d17d994a72f3f5ce9ee3effb287c8637521f",
+      "size_bytes": 18637
+    },
+    {
+      "path": "enemies/enemy_chef_attack.png",
+      "git_blob": "76e10fa429521c3e6c8d8bc09bc09d065649e873",
+      "size_bytes": 321874
+    },
+    {
+      "path": "enemies/enemy_chef_death.png",
+      "git_blob": "f803d7442f051ea5c8a0d603f1c232483723e5d4",
+      "size_bytes": 259852
+    },
+    {
+      "path": "enemies/enemy_chef_walk.png",
+      "git_blob": "28a2709e621bc44ce9bdfe3456db49a5e08f6e7d",
+      "size_bytes": 297133
+    },
+    {
+      "path": "enemies/enemy_chef_windup.png",
+      "git_blob": "aaae888d2b937c441f907a1c6f908470935b3e95",
+      "size_bytes": 236800
+    },
+    {
+      "path": "enemies/enemy_dancer_attack.png",
+      "git_blob": "7c7195a5658826f093d5ad00f4856e2ba0a473f2",
+      "size_bytes": 134266
+    },
+    {
+      "path": "enemies/enemy_dancer_death.png",
+      "git_blob": "e7351f86136c99add0c0bbc43882268857baca38",
+      "size_bytes": 51525
+    },
+    {
+      "path": "enemies/enemy_dancer_walk.png",
+      "git_blob": "471c08190cdb868dc7af9572539ff54c64ea1399",
+      "size_bytes": 87506
+    },
+    {
+      "path": "enemies/enemy_dancer_windup.png",
+      "git_blob": "7f35c66bb2e71df135f9af74c33cd176a72acfe2",
+      "size_bytes": 90703
+    },
+    {
+      "path": "enemies/enemy_drone_attack.png",
+      "git_blob": "d626cb73548e21c8cbd63dde0a07633c54f61140",
+      "size_bytes": 98134
+    },
+    {
+      "path": "enemies/enemy_drone_death.png",
+      "git_blob": "345c676fba5d0344256745cb11ba823d7de447b2",
+      "size_bytes": 130900
+    },
+    {
+      "path": "enemies/enemy_drone_walk.png",
+      "git_blob": "6816fa96732e9f5727bbbc8072aa49f052370fc9",
+      "size_bytes": 63353
+    },
+    {
+      "path": "enemies/enemy_drone_windup.png",
+      "git_blob": "c9ffe31f70f4e2300a8ddb5327ca3c0ea62c29dc",
+      "size_bytes": 55314
+    },
+    {
+      "path": "enemies/enemy_elite_attack.png",
+      "git_blob": "028be5b63663461c95649f23b84b3f07fcb4a632",
+      "size_bytes": 191414
+    },
+    {
+      "path": "enemies/enemy_elite_death.png",
+      "git_blob": "de4bd7dffc6e1ad9ccd6c2148eadec58350d3360",
+      "size_bytes": 198305
+    },
+    {
+      "path": "enemies/enemy_elite_walk.png",
+      "git_blob": "2c3da24ba21689a58e48b6d3f5c53f2bd850058c",
+      "size_bytes": 150509
+    },
+    {
+      "path": "enemies/enemy_elite_windup.png",
+      "git_blob": "19193ab600e4c4012d4e1e2abcdc7ce1853bd6f3",
+      "size_bytes": 105197
+    },
+    {
+      "path": "enemies/enemy_fanatic_attack.png",
+      "git_blob": "b0bdd6451d33ac9e9271f693632cf1c7adc5f4f7",
+      "size_bytes": 87194
+    },
+    {
+      "path": "enemies/enemy_fanatic_death.png",
+      "git_blob": "1de9c30102074b53287e81df91114cd72e5444ff",
+      "size_bytes": 132109
+    },
+    {
+      "path": "enemies/enemy_fanatic_walk.png",
+      "git_blob": "4960649bfb3a8f29b463acb7134d73b157f7385f",
+      "size_bytes": 92144
+    },
+    {
+      "path": "enemies/enemy_fanatic_windup.png",
+      "git_blob": "f259527e212cd0d62082efce086ea789dd564cf3",
+      "size_bytes": 107173
+    },
+    {
+      "path": "enemies/enemy_security_attack.png",
+      "git_blob": "1258e377e12b43a90decc46d419d89e419e61012",
+      "size_bytes": 77569
+    },
+    {
+      "path": "enemies/enemy_security_death.png",
+      "git_blob": "0ff7da634bd83621eefac148bb1877cd5ec30867",
+      "size_bytes": 97316
+    },
+    {
+      "path": "enemies/enemy_security_walk.png",
+      "git_blob": "1d37ed583e652ddb3a7cbb4aee744d7aa4e21053",
+      "size_bytes": 57752
+    },
+    {
+      "path": "enemies/enemy_security_windup.png",
+      "git_blob": "20bd011a35abe992501a148a2afc033c8aa021f8",
+      "size_bytes": 103713
+    },
+    {
+      "path": "environments/door_arched_open.png",
+      "git_blob": "fb4f5e6856926ab73c60894bada901f44edafab5",
+      "size_bytes": 118516
+    },
+    {
+      "path": "environments/door_gothic_closed.png",
+      "git_blob": "29ae58c63f96a3fbb912b9c92bf9af71ab1042f3",
+      "size_bytes": 130854
+    },
+    {
+      "path": "environments/door_gothic_open.png",
+      "git_blob": "2bfa12ae00279fb88816bcd6d1da30856108b6e6",
+      "size_bytes": 82800
+    },
+    {
+      "path": "environments/door_stained_closed.png",
+      "git_blob": "98e92819935403036c03411d979b57cc954b1717",
+      "size_bytes": 133889
+    },
+    {
+      "path": "environments/door_vip_crimson.png",
+      "git_blob": "2f4502ec192816fffec9b118fad5350823390a32",
+      "size_bytes": 94148
+    },
+    {
+      "path": "environments/portal_avaricia_gold.png",
+      "git_blob": "98109d3d9ffb6296efa795647157faa826110233",
+      "size_bytes": 151824
+    },
+    {
+      "path": "environments/portal_baroque_gold.png",
+      "git_blob": "86170a4995fd76fec7fcfbbbb4aa0c677336a6b4",
+      "size_bytes": 187243
+    },
+    {
+      "path": "environments/threshold_descent_crack.png",
+      "git_blob": "3064c8e9d5522e6bbf8fffafb4d349fedc5b5295",
+      "size_bytes": 60797
+    },
+    {
+      "path": "environments/threshold_descent_pad.png",
+      "git_blob": "59031f9a19187dc2a56bce0c56cafd17d333bddd",
+      "size_bytes": 174672
+    },
+    {
+      "path": "fase01/brand_divider.png",
+      "git_blob": "83a0bc5801c2f1e31de1f76f4e607d1f3e349e22",
+      "size_bytes": 1852
+    },
+    {
+      "path": "fase01/emblem_fox_glow.png",
+      "git_blob": "0bafe52faca82bc1a0d4e22300708ec020265661",
+      "size_bytes": 268783
+    },
+    {
+      "path": "fase01/loading_keyart_2k.webp",
+      "git_blob": "010de2f17b4fcc013d956109de0d13c04133dcbd",
+      "size_bytes": 489272
+    },
+    {
+      "path": "fase01/logo_deadbeat_trim.png",
+      "git_blob": "199707991835b464f53f9f70b647b4a5d07e2f71",
+      "size_bytes": 222080
+    },
+    {
+      "path": "fase01/menu_backdrop_2k.webp",
+      "git_blob": "febb9f77f856862816b01c8b02fa96990a6a78fb",
+      "size_bytes": 296076
+    },
+    {
+      "path": "floors/floor_00_limbo_marble.png",
+      "git_blob": "9ce19fc8063d963b4b3417a83ecca9426958649f",
+      "size_bytes": 466266
+    },
+    {
+      "path": "floors/floor_01_lust_dancefloor.png",
+      "git_blob": "08ebf8afe710bd306efe6ca1f7ceb39d6acbbb3e",
+      "size_bytes": 416615
+    },
+    {
+      "path": "floors/floor_02_gula_terracotta.png",
+      "git_blob": "efe8f47b82949cee154de45cdde86530e11fe9ab",
+      "size_bytes": 481091
+    },
+    {
+      "path": "floors/floor_03_greed_slate_gold.png",
+      "git_blob": "c62045977dd74afd7275704430b452c613e702c1",
+      "size_bytes": 315613
+    },
+    {
+      "path": "floors/floor_04_wrath_burgundy.png",
+      "git_blob": "0b2a7ec7dca9a80b9b91b23963f693a3da1288c2",
+      "size_bytes": 401523
+    },
+    {
+      "path": "floors/floor_05_pride_obsidian_gold.png",
+      "git_blob": "8e8607ffa8132314ba4358faf8995341c66cd7c7",
+      "size_bytes": 430323
+    },
+    {
+      "path": "floors/floor_06_violence_ash_slabs.png",
+      "git_blob": "4534409f2b83704bf350222a9c92473e15c1082a",
+      "size_bytes": 499883
+    },
+    {
+      "path": "floors/floor_07_envy_travertine.png",
+      "git_blob": "1243d0839df7d0194c97e21292bef83b5249b8b2",
+      "size_bytes": 461885
+    },
+    {
+      "path": "floors/floor_08_ice_abyssal.png",
+      "git_blob": "686076660cb28fa56625b271a2d6d9818ec09587",
+      "size_bytes": 473692
+    },
+    {
+      "path": "floors/floor_09_core_cosmic_vein.png",
+      "git_blob": "919c1ca93d4ec299955eb4d799a96fdb2ba6c96a",
+      "size_bytes": 437993
+    },
+    {
+      "path": "floors/floor_10_hub_checker.png",
+      "git_blob": "4228bf9e3d6ff46a607fa4ac5953914a0cf0b846",
+      "size_bytes": 530743
+    },
+    {
+      "path": "floors/floor_11_vip_velvet.png",
+      "git_blob": "62c3c17f89e119433b5370cd20397d1f540bd1b7",
+      "size_bytes": 533782
+    },
+    {
+      "path": "floors/hub_floor_main.png",
+      "git_blob": "c393d1e8b51dd09c1703610e08489c9b0db21208",
+      "size_bytes": 251692
+    },
+    {
+      "path": "fonts/bangers-latin-400-normal.woff2",
+      "git_blob": "76d707cad23f019ed661f88250805c529a5846b7",
+      "size_bytes": 23528
+    },
+    {
+      "path": "fonts/barlow-condensed-latin-700-italic.woff2",
+      "git_blob": "2e7b15b797a6cfcb28f518784d8b784ede3e3794",
+      "size_bytes": 23796
+    },
+    {
+      "path": "logos/emblem_fox_crown.png",
+      "git_blob": "5d6f350be9eefa5c3fb9feba8c5c77ab565c5c5b",
+      "size_bytes": 104133
+    },
+    {
+      "path": "logos/logo_deadbeat_graffiti.png",
+      "git_blob": "b0ae7f97a53369a183cc82e574303d824b1ffe8b",
+      "size_bytes": 227281
+    },
+    {
+      "path": "manifest.json",
+      "git_blob": "79885348dd4075c49f4385e50d8f5dd072fd041b",
+      "size_bytes": 140418
+    },
+    {
+      "path": "pickups/pickup_ammo_00.png",
+      "git_blob": "24653d462e882375e73845960d335a77104a6a46",
+      "size_bytes": 16131
+    },
+    {
+      "path": "pickups/pickup_bomb_00.png",
+      "git_blob": "673f68584aad4204cf6a27b74f416dbf8b70bd30",
+      "size_bytes": 15332
+    },
+    {
+      "path": "pickups/pickup_boost_00.png",
+      "git_blob": "96b314179c686d84082f9c1770920fd08ad2dff3",
+      "size_bytes": 16687
+    },
+    {
+      "path": "pickups/pickup_companion_00.png",
+      "git_blob": "1ba6ce10b7ef3a3b7ff304585081794b9f3f4a57",
+      "size_bytes": 18128
+    },
+    {
+      "path": "pickups/pickup_credits_00.png",
+      "git_blob": "81b9be942523e7036dddc71604252362cdef9216",
+      "size_bytes": 28749
+    },
+    {
+      "path": "pickups/pickup_damageup_00.png",
+      "git_blob": "b906da70b3fb13fe0c8a6aedfe4b2d9e4441b236",
+      "size_bytes": 20428
+    },
+    {
+      "path": "pickups/pickup_fireup_00.png",
+      "git_blob": "b963d9b8d58ab7a19dc4b6061ef09ed771b35c75",
+      "size_bytes": 26255
+    },
+    {
+      "path": "pickups/pickup_heart_00.png",
+      "git_blob": "c5c8c7a756ce8e838b81844e129653cc624de0f9",
+      "size_bytes": 10487
+    },
+    {
+      "path": "pickups/pickup_mutation_00.png",
+      "git_blob": "077b1fa70cc8809f7d4d3bcc929fe5b36030b093",
+      "size_bytes": 28989
+    },
+    {
+      "path": "pickups/pickup_shield_00.png",
+      "git_blob": "72ff59a8f55b644653375218b2317b6de3fd7dc4",
+      "size_bytes": 31003
+    },
+    {
+      "path": "pickups/pickup_speedup_00.png",
+      "git_blob": "8863a0cc5435f4078a539349cc2c6f319e89d132",
+      "size_bytes": 30318
+    },
+    {
+      "path": "pickups/pickup_turret_00.png",
+      "git_blob": "eb2d0f43f95722a5f6e8031a00dafc7c03d32ec5",
+      "size_bytes": 23052
+    },
+    {
+      "path": "pickups/relic_coil.png",
+      "git_blob": "2a50b646238ef9b559fb73345da079ca21e2e467",
+      "size_bytes": 29340
+    },
+    {
+      "path": "pickups/relic_echo.png",
+      "git_blob": "e21e4fb0df8f5c161d9f22fc53d98776dea0d02d",
+      "size_bytes": 16875
+    },
+    {
+      "path": "pickups/relic_lowpass.png",
+      "git_blob": "3cc6158266a65c469746cd38665b73c7b1f0998a",
+      "size_bytes": 46390
+    },
+    {
+      "path": "pickups/relic_magnet.png",
+      "git_blob": "268991fd547bbaef7cd0b346707c7b0cdbc04f26",
+      "size_bytes": 18642
+    },
+    {
+      "path": "pickups/relic_needle.png",
+      "git_blob": "5398426c3d33d483909080acc10fbbb14e41b377",
+      "size_bytes": 6267
+    },
+    {
+      "path": "pickups/relic_pact.png",
+      "git_blob": "85dc9cd01d3a00508313e75d1082c4b51a3c6c98",
+      "size_bytes": 27677
+    },
+    {
+      "path": "pickups/relic_prism.png",
+      "git_blob": "4405d1d07491b98a3758c88de678fdabae344ce4",
+      "size_bytes": 28178
+    },
+    {
+      "path": "pickups/relic_tempo.png",
+      "git_blob": "c92c5b04eeece2d13fa342f6f2abd21e414d2aaf",
+      "size_bytes": 32999
+    },
+    {
+      "path": "prefabs/club/canal-cabina.png",
+      "git_blob": "b50982d0a94b766d8af96ea6010414302c9ceabb",
+      "size_bytes": 345
+    },
+    {
+      "path": "prefabs/club/cantoTarima.png",
+      "git_blob": "9dcbb2bf2163ba7c0af20b2f2eb410aebd8146d7",
+      "size_bytes": 6716
+    },
+    {
+      "path": "prefabs/club/cara.png",
+      "git_blob": "0ac8838369567fd3ffe4845bc2b7e71e81227f8e",
+      "size_bytes": 11336
+    },
+    {
+      "path": "prefabs/club/contrahuella.png",
+      "git_blob": "5eceea5504dd7c2151f5ebecbd827403f4473c17",
+      "size_bytes": 2519
+    },
+    {
+      "path": "prefabs/club/difusor-S.png",
+      "git_blob": "b4ec24e9852bb322b26dcf4ffdb7349a1dcd0623",
+      "size_bytes": 537
+    },
+    {
+      "path": "prefabs/club/jamba-E-0.png",
+      "git_blob": "d2c37d063ff238775bfbec172f2dce1e7815c0ee",
+      "size_bytes": 3209
+    },
+    {
+      "path": "prefabs/club/jamba-E-1.png",
+      "git_blob": "5be0c0da01a1131e95a50a57adb2f400fd603d73",
+      "size_bytes": 3202
+    },
+    {
+      "path": "prefabs/club/jamba-N-0.png",
+      "git_blob": "69a5d420fe304c73596c3aa917fceefdd5007001",
+      "size_bytes": 1625
+    },
+    {
+      "path": "prefabs/club/jamba-N-1.png",
+      "git_blob": "dd945ae847193d29afec8fad60ed684d5fbed108",
+      "size_bytes": 1618
+    },
+    {
+      "path": "prefabs/club/jamba-S-0.png",
+      "git_blob": "42d1d448521c28d18ef95d05c4cc7fd3a5abcda1",
+      "size_bytes": 3025
+    },
+    {
+      "path": "prefabs/club/jamba-S-1.png",
+      "git_blob": "4346a521340c86931b9db4389bd0c57c310b5c93",
+      "size_bytes": 3034
+    },
+    {
+      "path": "prefabs/club/jamba-W-0.png",
+      "git_blob": "b2a5b31c1c5babd8bc5860c414220539014f67a3",
+      "size_bytes": 3113
+    },
+    {
+      "path": "prefabs/club/jamba-W-1.png",
+      "git_blob": "89b4382b017a23f799c76dbf382fad513ef1c4f8",
+      "size_bytes": 3119
+    },
+    {
+      "path": "prefabs/club/mesa-N-intacto-sombra.png",
+      "git_blob": "69994f3eaf2d2450c98556c98c5a0735b9adc275",
+      "size_bytes": 887
+    },
+    {
+      "path": "prefabs/club/mesa-N-intacto.png",
+      "git_blob": "c997f49c58ccf4a6634f576752f3f9c6736ae488",
+      "size_bytes": 17481
+    },
+    {
+      "path": "prefabs/club/mesa-N-roto-sombra.png",
+      "git_blob": "256b8a6ac211f386c48f3e234f7cb1ca023ba316",
+      "size_bytes": 632
+    },
+    {
+      "path": "prefabs/club/mesa-N-roto.png",
+      "git_blob": "773d6ec394909e49bfa6545f080c142ea8be1575",
+      "size_bytes": 7236
+    },
+    {
+      "path": "prefabs/club/monitor-S-intacto-sombra.png",
+      "git_blob": "dbaa2444aec92ece765e8185217c002334a3bec2",
+      "size_bytes": 689
+    },
+    {
+      "path": "prefabs/club/monitor-S-intacto.png",
+      "git_blob": "412a86ddabab413bc753e68e18464f41237adc77",
+      "size_bytes": 26095
+    },
+    {
+      "path": "prefabs/club/panel-E-intacto-sombra.png",
+      "git_blob": "e66ffddfc7562ceafb0dbeab03c23f16603761da",
+      "size_bytes": 466
+    },
+    {
+      "path": "prefabs/club/panel-E-intacto.png",
+      "git_blob": "fa6bea45c8ecdfeb504d265abab53c24682c0301",
+      "size_bytes": 19900
+    },
+    {
+      "path": "prefabs/club/pisada-5.png",
+      "git_blob": "87e3b24dc1e6c5ae861c3ed05c23fc5c4f701191",
+      "size_bytes": 7057
+    },
+    {
+      "path": "prefabs/club/pisada-7.png",
+      "git_blob": "f7620d1fd563183228d2f5d5ff415dd03d0599e3",
+      "size_bytes": 6910
+    },
+    {
+      "path": "prefabs/club/pivots.json",
+      "git_blob": "19426354d80a1ddf1dbcdbf65c58536f60d34b9e",
+      "size_bytes": 1163
+    },
+    {
+      "path": "prefabs/club/puesto-N-intacto-sombra.png",
+      "git_blob": "12e4e4cf28912d6af58453559df07531c1a391d2",
+      "size_bytes": 773
+    },
+    {
+      "path": "prefabs/club/puesto-N-intacto.png",
+      "git_blob": "e69f80abef8294fa0780a0cdd2e1d2ef6982a1f7",
+      "size_bytes": 24159
+    },
+    {
+      "path": "prefabs/club/sofa-W-intacto-sombra.png",
+      "git_blob": "da15d05fa71b7b011bfae1a6a803a8c36ec0164e",
+      "size_bytes": 938
+    },
+    {
+      "path": "prefabs/club/sofa-W-intacto.png",
+      "git_blob": "3d4269b9aea3467b80038c6cabc6feddf6647a07",
+      "size_bytes": 32607
+    },
+    {
+      "path": "prefabs/club/sofa-W-roto-sombra.png",
+      "git_blob": "9940d44c32d4ce8d4f31242747df8f70eecc168d",
+      "size_bytes": 735
+    },
+    {
+      "path": "prefabs/club/sofa-W-roto.png",
+      "git_blob": "2782fee6767113f14bdedc5dc8538846a63a0403",
+      "size_bytes": 11004
+    },
+    {
+      "path": "prefabs/club/suelo.png",
+      "git_blob": "1ebe976be18c7b1bb14901439a79ab7c22e5d9e6",
+      "size_bytes": 39450
+    },
+    {
+      "path": "prefabs/club/tapa.png",
+      "git_blob": "47afd02a9e4f57a6b3fe1a9a268255f743e0d1ef",
+      "size_bytes": 3976
+    },
+    {
+      "path": "prefabs/club/tarima.png",
+      "git_blob": "708095b5ed23bc4e1b9c70e4a05163d1c5ff458b",
+      "size_bytes": 48357
+    },
+    {
+      "path": "prefabs/club/umbral-E.png",
+      "git_blob": "3c7129de07d255321772702f3a23bf108fe87d10",
+      "size_bytes": 37537
+    },
+    {
+      "path": "prefabs/club/umbral-N.png",
+      "git_blob": "33e323ec6ef253ad0a8d359fcd13c0b3c13460f7",
+      "size_bytes": 35294
+    },
+    {
+      "path": "prefabs/club/umbral-S.png",
+      "git_blob": "d483dcb5fddd8ba5094b1da0dfa88dff91d48e35",
+      "size_bytes": 35369
+    },
+    {
+      "path": "prefabs/club/umbral-W.png",
+      "git_blob": "a85e7a88045687b5eb6744e0b339dc58b619bbc7",
+      "size_bytes": 37599
+    },
+    {
+      "path": "props/hub_portal_frame.png",
+      "git_blob": "bf740d0c166119b84724033f33e61c73c2d6e32c",
+      "size_bytes": 82134
+    },
+    {
+      "path": "props/prop_arcade_cabinet.png",
+      "git_blob": "f9387420aececc7da9e085e90488565fbed5335d",
+      "size_bytes": 97698
+    },
+    {
+      "path": "props/prop_arcane_pedestal.png",
+      "git_blob": "3b4931dd809d0f325fe36fe4dbd70eae93b88e1f",
+      "size_bytes": 82637
+    },
+    {
+      "path": "props/prop_armchair_vip.png",
+      "git_blob": "0a6238e6894ef4a97f18c779736f2de992f0cb76",
+      "size_bytes": 59879
+    },
+    {
+      "path": "props/prop_astral_table.png",
+      "git_blob": "2af14a8dbff3d9be00b75c5c762908781597ae75",
+      "size_bytes": 115327
+    },
+    {
+      "path": "props/prop_banquet_table.png",
+      "git_blob": "2af428bd0bc128ab274a3ade6f287d3acd15598f",
+      "size_bytes": 114097
+    },
+    {
+      "path": "props/prop_bar_bottles.png",
+      "git_blob": "df9c94ce69a93dd7cf3b16741119b1ea0eeb2d25",
+      "size_bytes": 46746
+    },
+    {
+      "path": "props/prop_bar_counter.png",
+      "git_blob": "8e75246663b1e1c85e1170eb37f693223982896c",
+      "size_bytes": 127624
+    },
+    {
+      "path": "props/prop_barrel_infernal.png",
+      "git_blob": "1b6201f81bef002e744764b62c06426a0c7d3f01",
+      "size_bytes": 65926
+    },
+    {
+      "path": "props/prop_bench_neon.png",
+      "git_blob": "873b401da709983c9c4fb85351cc1740c61c02c9",
+      "size_bytes": 49277
+    },
+    {
+      "path": "props/prop_bollard_pair.png",
+      "git_blob": "d2cc135165b622e83191a7f83c5eacbfab025749",
+      "size_bytes": 19678
+    },
+    {
+      "path": "props/prop_bookshelf_hub.png",
+      "git_blob": "33499f63e9c337c4f5a77c19f871ed710f9eff86",
+      "size_bytes": 90290
+    },
+    {
+      "path": "props/prop_candelabra_floor.png",
+      "git_blob": "a5b3e93e8f68c3745192752c7b60c702f572ff68",
+      "size_bytes": 57053
+    },
+    {
+      "path": "props/prop_chandelier_gold.png",
+      "git_blob": "839939adb6bedc65459c5097911dfbae82df308f",
+      "size_bytes": 69804
+    },
+    {
+      "path": "props/prop_chest_closed.png",
+      "git_blob": "256ca263ac2fcbcc10c9f356a5ac5198cd377d23",
+      "size_bytes": 55924
+    },
+    {
+      "path": "props/prop_chest_open.png",
+      "git_blob": "770012b706eecfc13165898d02bc94d79baf2283",
+      "size_bytes": 59159
+    },
+    {
+      "path": "props/prop_cooler_neon.png",
+      "git_blob": "2b534a104cf1d6626d4ad8e8ad651bcaf715612f",
+      "size_bytes": 111954
+    },
+    {
+      "path": "props/prop_crate_club.png",
+      "git_blob": "90e9f5a6702f4c1e5c9eb8af124f0d8b7e721032",
+      "size_bytes": 47561
+    },
+    {
+      "path": "props/prop_dj_booth.png",
+      "git_blob": "f08175f2fca2f5b0a7da081e0074509a467b246d",
+      "size_bytes": 180989
+    },
+    {
+      "path": "props/prop_gilded_altar.png",
+      "git_blob": "0f8ee9d1ade780d20a25abfd71bb0fdd6b550625",
+      "size_bytes": 114347
+    },
+    {
+      "path": "props/prop_gothic_statue.png",
+      "git_blob": "afddb957de268d8711e98e13124b7f4c76ca8c25",
+      "size_bytes": 26553
+    },
+    {
+      "path": "props/prop_hub_fox_neon.png",
+      "git_blob": "9fe030e9a8ccaa1c48c3e2aa7e84d23c042604a6",
+      "size_bytes": 173337
+    },
+    {
+      "path": "props/prop_mirror_baroque.png",
+      "git_blob": "6d65f85263430053447ed43ef06c75560942278d",
+      "size_bytes": 85464
+    },
+    {
+      "path": "props/prop_neon_flower.png",
+      "git_blob": "fcda1b9bcab94ef381fcbfd619f1603889456f61",
+      "size_bytes": 65318
+    },
+    {
+      "path": "props/prop_neon_palm.png",
+      "git_blob": "d48da1dbb3093014e0a64622d8dce64300192df1",
+      "size_bytes": 71281
+    },
+    {
+      "path": "props/prop_potted_plant.png",
+      "git_blob": "69e751ad645195259acd310b438ee31759c1f2c2",
+      "size_bytes": 78607
+    },
+    {
+      "path": "props/prop_sigil_poster.png",
+      "git_blob": "c051f6689ae2f6aa3a1ef6782694cd35ac3d8bde",
+      "size_bytes": 39924
+    },
+    {
+      "path": "props/prop_sofa_black.png",
+      "git_blob": "8cf146a525881eba89260de663e1799d2dd5f5d4",
+      "size_bytes": 73940
+    },
+    {
+      "path": "props/prop_sofa_magenta.png",
+      "git_blob": "e785dca7cb33c5f7aa72fbace8c9088354774ee1",
+      "size_bytes": 86761
+    },
+    {
+      "path": "props/prop_speaker_tower.png",
+      "git_blob": "b02e60046cf43a1dc3e480964d13ed85c3c11db9",
+      "size_bytes": 117293
+    },
+    {
+      "path": "props/prop_subwoofer_cyan.png",
+      "git_blob": "b3f751276b386865b4113e9ffabf43748c33fbbb",
+      "size_bytes": 97008
+    },
+    {
+      "path": "props/prop_tesla_orb.png",
+      "git_blob": "07f5824a3d35e6064187ab71620599743715c6f9",
+      "size_bytes": 66992
+    },
+    {
+      "path": "props/prop_vending_machine.png",
+      "git_blob": "82a87aeebccf7773975bcd2d4d2d18530067dae7",
+      "size_bytes": 119571
+    },
+    {
+      "path": "props/prop_weapon_rack.png",
+      "git_blob": "2ee9f440701c971efc33b4429d1289382a09ec86",
+      "size_bytes": 57007
+    },
+    {
+      "path": "ui/dialogue_portrait_armorer.png",
+      "git_blob": "ea6c031cd8ad6482cb6afdda8fe24803dfa34091",
+      "size_bytes": 325355
+    },
+    {
+      "path": "ui/dialogue_portrait_bartender.png",
+      "git_blob": "1020de3c7ec2063986413e788f72af9fd82ca9f9",
+      "size_bytes": 242285
+    },
+    {
+      "path": "ui/dialogue_portrait_dj.png",
+      "git_blob": "e675a32368013aaa557fdcb9de64b644337154eb",
+      "size_bytes": 242199
+    },
+    {
+      "path": "ui/hud_credit_coin.png",
+      "git_blob": "6231f43fcc2b77ac633a4f86fc9968300700c8d5",
+      "size_bytes": 16733
+    },
+    {
+      "path": "ui/hud_heart_empty.png",
+      "git_blob": "38538084acf79ad8802df9375aa290a3da84beb9",
+      "size_bytes": 10725
+    },
+    {
+      "path": "ui/hud_heart_full.png",
+      "git_blob": "c86e452a93f98ae1b014a2ca414569783e71020f",
+      "size_bytes": 11918
+    },
+    {
+      "path": "ui/hud_portrait_protagonist.png",
+      "git_blob": "26319dff623b4d07f93bead6a95484e18eca2da8",
+      "size_bytes": 55507
+    },
+    {
+      "path": "ui/hud_shield_badge.png",
+      "git_blob": "10d2208d62f8fa31034eee608445f354ab70fac0",
+      "size_bytes": 13868
+    },
+    {
+      "path": "ui/hud_skill_bomb.png",
+      "git_blob": "646671f3c32b1761ce0edf7b76e32881e1d3e93f",
+      "size_bytes": 15234
+    },
+    {
+      "path": "ui/hud_skill_boost.png",
+      "git_blob": "2336c24b451476b12b363d90c9b69e500e30acf0",
+      "size_bytes": 9832
+    },
+    {
+      "path": "ui/hud_skill_dodge.png",
+      "git_blob": "6d24281fe43bea66b185ebf38306c2e2f8f236ca",
+      "size_bytes": 16639
+    },
+    {
+      "path": "ui/map_infernal_tower.png",
+      "git_blob": "910fbca4852200d6647aae0add7be559daf0b83c",
+      "size_bytes": 383435
+    },
+    {
+      "path": "ui/menu_main_backdrop.png",
+      "git_blob": "52a06fb0b38be396d5b2a7936cde56394ddcda09",
+      "size_bytes": 939424
+    },
+    {
+      "path": "ui/menu_main_backdrop_a.jpg",
+      "git_blob": "cab34dade008c0aa6b859d9e763f0713ad5902c3",
+      "size_bytes": 440284
+    },
+    {
+      "path": "ui/scenes/customize.jpg",
+      "git_blob": "dd43e10336c2b691ba64bf10dc7d02c3aa1a20c3",
+      "size_bytes": 192331
+    },
+    {
+      "path": "ui/scenes/extras.jpg",
+      "git_blob": "28aa0451a923495e4a7a03eddbaa4da02e0fc5a7",
+      "size_bytes": 152853
+    },
+    {
+      "path": "ui/scenes/gameover.jpg",
+      "git_blob": "6d927b6b86a76c2640d27d94fee94e295b8fb15c",
+      "size_bytes": 222534
+    },
+    {
+      "path": "ui/scenes/hero.png",
+      "git_blob": "432a2a855fc98a5af319f28a0417d46ee09dab61",
+      "size_bytes": 368912
+    },
+    {
+      "path": "ui/scenes/options.jpg",
+      "git_blob": "31a213475af506e10fc4d8e547a32dab0e43b87e",
+      "size_bytes": 184870
+    },
+    {
+      "path": "ui/scenes/portada_descenso.jpg",
+      "git_blob": "2cd79b38797da9f22eff98f7858dcd31051f36e2",
+      "size_bytes": 228645
+    },
+    {
+      "path": "ui/scenes/progression.jpg",
+      "git_blob": "4581cf6adbfd9a241839a1c97d430fd4d7c28b7d",
+      "size_bytes": 290534
+    },
+    {
+      "path": "ui/ui_defeat_emblem.png",
+      "git_blob": "9185805e7eabff5fcf8575d82b00d93ed2339f14",
+      "size_bytes": 126959
+    },
+    {
+      "path": "ui/ui_shop_emblem.png",
+      "git_blob": "57f72b07da9f0ea789575b2d3543dde84e7c09b1",
+      "size_bytes": 56877
+    },
+    {
+      "path": "ui/ui_victory_emblem.png",
+      "git_blob": "f69523537692a6653f1dfb34407bccba14ab982d",
+      "size_bytes": 244820
+    },
+    {
+      "path": "ui/vault-stamp.svg",
+      "git_blob": "dc365beff6e585ad5f8b789afcfff7f7b8911ce9",
+      "size_bytes": 483
+    },
+    {
+      "path": "walls/wall_core_monolith.png",
+      "git_blob": "1a5f43495549bdb64ca6d78f4690fe836c0924f2",
+      "size_bytes": 117995
+    },
+    {
+      "path": "walls/wall_gula_banquet.png",
+      "git_blob": "2982c837400ee705728c942f5fb76f19c4f610dc",
+      "size_bytes": 86924
+    },
+    {
+      "path": "walls/wall_ice_glacier.png",
+      "git_blob": "1e367c865d039857b2e4dfe7609e2d372f918042",
+      "size_bytes": 128471
+    },
+    {
+      "path": "walls/wall_panel_gothic_niche.png",
+      "git_blob": "b1a343adfecb7af208b422665869986a3de63650",
+      "size_bytes": 81813
+    },
+    {
+      "path": "walls/wall_panel_heavy_base.png",
+      "git_blob": "6b44227206550abc2fa46865124d1843b039bdfe",
+      "size_bytes": 127400
+    },
+    {
+      "path": "walls/wall_panel_neon_crown.png",
+      "git_blob": "ec8073be1e706ef130590fb991246f0b2f1379e1",
+      "size_bytes": 109474
+    },
+    {
+      "path": "walls/wall_panel_tall_neon.png",
+      "git_blob": "38f33d8061903e988e5e7bca176a4dbf0190b351",
+      "size_bytes": 105899
+    },
+    {
+      "path": "walls/wall_panel_vip_window.png",
+      "git_blob": "4b8a856cc737240fd6e711c5ba1dbed443a9277b",
+      "size_bytes": 114990
+    },
+    {
+      "path": "walls/wall_pillar_obsidian.png",
+      "git_blob": "bb771f8ef0a8a192a3ef831cfc2b35d14644e269",
+      "size_bytes": 56230
+    },
+    {
+      "path": "walls/wall_wrath_furnace.png",
+      "git_blob": "65e81e50a2d1341eaee30737d58498342e596f2a",
+      "size_bytes": 103521
+    },
+    {
+      "path": "weapons/weapon_c003_laser.png",
+      "git_blob": "c72fc03f0b5f09c02aa2553d8404e1e670bc1d2f",
+      "size_bytes": 35291
+    },
+    {
+      "path": "weapons/weapon_c005_needler.png",
+      "git_blob": "3b44d473a4a069f12129a6296a7c53d4a9edfca9",
+      "size_bytes": 44744
+    },
+    {
+      "path": "weapons/weapon_c007_magnum.png",
+      "git_blob": "b3dabcebdfda009c221351d44f4e9d187cbd93a4",
+      "size_bytes": 34275
+    },
+    {
+      "path": "weapons/weapon_c008_silenciada.png",
+      "git_blob": "b480d35e05df44262d3af17d46c16bd39aed4d66",
+      "size_bytes": 19779
+    },
+    {
+      "path": "weapons/weapon_c009_desert_eagle.png",
+      "git_blob": "b197dde5e488c492e42a63ed64f9ab59835c01dc",
+      "size_bytes": 33752
+    },
+    {
+      "path": "weapons/weapon_c010_explosiva.png",
+      "git_blob": "e7ec0cede09253506b811cc08b22c7b26e799c7e",
+      "size_bytes": 25041
+    },
+    {
+      "path": "weapons/weapon_c011_de_veneno.png",
+      "git_blob": "e5da65bf55243c88eb838ad9857939b0c9dd411e",
+      "size_bytes": 29187
+    },
+    {
+      "path": "weapons/weapon_c012_de_hielo.png",
+      "git_blob": "12de71e9018643c234b4baddcde33f1b1558678d",
+      "size_bytes": 36691
+    },
+    {
+      "path": "weapons/weapon_c013_escopeta.png",
+      "git_blob": "19921be60010167d666c79262709e6d214fb31cb",
+      "size_bytes": 11502
+    },
+    {
+      "path": "weapons/weapon_c015_escopeta_automatica.png",
+      "git_blob": "4c695e7cd9baf0954da6b255c1d46d6e0323d0db",
+      "size_bytes": 23162
+    },
+    {
+      "path": "weapons/weapon_m1911.png",
+      "git_blob": "51b1f465a99555370ffeeee8f5eb380faf340dce",
+      "size_bytes": 24722
+    },
+    {
+      "path": "weapons/weapon_magnum.png",
+      "git_blob": "85fb3737724ae94bd01820240582cb1c70182da0",
+      "size_bytes": 22639
+    },
+    {
+      "path": "weapons/weapon_olympia.png",
+      "git_blob": "2439304c6453d9ee5e348c7bb97bfbf390ac0df3",
+      "size_bytes": 13892
+    },
+    {
+      "path": "weapons/weapon_plasma.png",
+      "git_blob": "8a749f931e17cfe4734d2d6157423a8a1661a59a",
+      "size_bytes": 31236
+    },
+    {
+      "path": "weapons/weapon_ricochet.png",
+      "git_blob": "79278c66483eeff3a5dd7cd993dc713211b98196",
+      "size_bytes": 25232
+    },
+    {
+      "path": "weapons/weapon_uzi.png",
+      "git_blob": "985487f3f0106884467774c63a31732fc54cf54c",
+      "size_bytes": 17491
+    }
+  ]
+}
